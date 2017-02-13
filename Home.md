@@ -1,0 +1,1 @@
+Yo whaddup, this is the one and only dawg wiki. this is the only place where you can fin dout about everything im doin.
